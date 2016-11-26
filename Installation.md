@@ -34,7 +34,8 @@ Install from a Git checkout:
     cd ../suricata
     pip install .
 
-This installs ampt-monitor into the virtualenv. 
+This installs `ampt-monitor` and the Suricata log module
+`ampt-monitor-suricata` into the virtualenv.
 
 ## Configuration
 
