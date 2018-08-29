@@ -2,7 +2,8 @@
 
 ----
 
-**Note**: AMPT is currently in [alpha][alpha] status and development is underway.
+**Note**: AMPT is currently in [alpha][alpha] status and development is
+underway.
 
 ----
 
@@ -11,11 +12,12 @@ the problems it solves.
 
 ## ampt-monitor
 
-The AMPT Event Monitor is a log file and data monitoring utility for the AMPT passive network tools monitor. It provides the following:
+The AMPT Event Monitor is a log file and data monitoring utility for the AMPT
+passive network tools monitor. It provides the following:
 
 * Modular design to support addition of plugins to read sensor logs
 * Configuration handling for monitor core and plugins
-* HTTP communication with AMPT manager
+* Communication with AMPT manager
 
 Other AMPT components include:
 
