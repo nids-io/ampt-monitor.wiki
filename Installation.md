@@ -1,12 +1,11 @@
 ## Requirements
 
-ampt-monitor currently requires Python 3. Support for Python 2.x is not
-planned for the future.
+ampt-monitor currently requires Python 3.
 
 Currently ampt-monitor only provides [Suricata IDS][suricata] EVE logging
 support via the built-in `ampt-monitor-suricata-eve` plugin. Additional event
 log plugins for other sensors are planned for future development. Event log
-plugins may also be developed as external plugins.
+plugins may also be developed as external packages.
 
 ### Environment
 
@@ -16,10 +15,6 @@ environment where desired, in this example we use `~/venv.d/ampt-monitor`):
 
     mkdir -p ~/venv.d
     python3 -mvenv ~/venv.d/ampt-monitor
-    source ~/venv.d/ampt-monitor/bin/activate
-
-The remainder of setup is completed within the virtual environment. To exit
-the virtualenv, use the `deactivate` command.
 
 The preferred installation method is to use Pip. ampt-monitor and
 ampt-monitor-suricata-eve rely on a handful of libraries; all of them are
@@ -31,8 +26,8 @@ Install from a Git checkout:
 
     git clone https://github.com/nids-io/ampt-monitor.git
     cd ampt-monitor
-    pip install core/
-    pip install plugins/suricata_eve/
+    ~/venv.d/ampt-monitor/bin/pip install core/
+    ~/venv.d/ampt-monitor/bin/pip install plugins/suricata_eve/
 
 This installs `ampt-monitor` and the Suricata log module
 `ampt-monitor-suricata-eve` into the virtualenv.
